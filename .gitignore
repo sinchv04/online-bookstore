@@ -1,0 +1,7 @@
+bookstore-frontend/node_modules/
+bookstore/dist/
+
+online-bookstore-backend/target/
+
+.idea/
+.vscode/
