@@ -31,6 +31,6 @@ public class AuthController {
         if (dbUser != null && passwordEncoder.matches(user.getPassword(), dbUser.getPassword())) {
             return "Login successful!";
         }
-        return "Invalid username or password!";
+        return "Invalid username ;
     }
 }
